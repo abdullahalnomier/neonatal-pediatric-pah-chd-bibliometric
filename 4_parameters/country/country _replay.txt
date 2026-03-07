@@ -1,0 +1,8 @@
+label	replace by 
+usa	United States
+Ireland	United Kingdom
+England	United Kingdom
+Scotland	United Kingdom
+Wales	United Kingdom
+Taiwan	China
+peoples r china	China
